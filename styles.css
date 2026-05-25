@@ -1,0 +1,56 @@
+header {
+    background-color: rgb(174, 174, 189);
+    width: 100%;
+    /*ancho*/
+    height: 30px;
+    /*alto*/
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+}
+
+a {
+    color: rgb(2, 10, 10);
+    font-size: larger;
+
+}
+
+.producto1 {
+    border: 10px solid;
+    width: 250px;
+    border-radius: 50px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.producto1 img {
+    width: 150px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+}
+
+button {
+    background-color: coral;
+    border-radius: 250px;
+    font-size: larger;
+}
+
+.carousel-inner img {
+      margin-top: 20px;
+    height: 450px;
+    display: flex;
+}
+
+.carousel {
+    justify-content: center;
+    margin-top: 20px;
+    width: 600px;
+}
